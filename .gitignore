@@ -1,0 +1,18 @@
+# Windows / mac
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+dataset/
+checkpoint/
+*.h5
+*.pkl
